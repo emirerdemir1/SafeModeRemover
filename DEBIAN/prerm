@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+if [ -x /usr/bin/safemoderemover ]; then
+  /usr/bin/safemoderemover disable >/dev/null 2>&1 || true
+fi
+exit 0

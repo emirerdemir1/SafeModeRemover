@@ -1,0 +1,9 @@
+Package: com.emir.safemoderemover
+Name: SafeModeRemover
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Disables Sonar Safe Mode on Sonar 1.1.2 (arm64 test device). Includes enable/disable CLI and restores original on removal.
+Maintainer: Emir Erdemir
+Author: Emir Erdemir
+Section: Tweaks
+Depends: firmware (>= 12.0), com.staturnz.sonar (= 1.1.2)
